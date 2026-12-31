@@ -83,4 +83,6 @@ GitHub: https://github.com/armacreation
 
 ---
 
+## 📸 Application Screenshot
 
+![House Price Prediction App](screenshot.png)
