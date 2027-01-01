@@ -1,15 +1,19 @@
- # 🏡 House Price Prediction AI
+# 🏡 House Price Prediction Using Machine Learning
 
-A Machine Learning web application that predicts house prices based on property features using Python, Scikit-learn, and Streamlit.
+A Machine Learning web application that predicts house prices based on property features using Python and Linear Regression.
 
-## 🚀 Features
+## 🚀 Project Overview
+
+This project uses Machine Learning to estimate house prices based on different property characteristics. It includes a trained Linear Regression model and an interactive web interface developed with Streamlit.
+
+## ✨ Features
 
 - Predicts estimated house prices.
-- Takes house area, bedrooms, bathrooms, and stories as input.
-- Considers parking, air conditioning, guestroom, basement, and other facilities.
-- Includes furnishing status selection.
-- Uses a trained Linear Regression model.
-- Interactive and user-friendly Streamlit interface.
+- Interactive Streamlit web interface.
+- Uses Linear Regression algorithm.
+- Processes property features for prediction.
+- Saves and loads the trained Machine Learning model.
+- User-friendly input interface.
 
 ## 🛠️ Technologies Used
 
@@ -17,6 +21,7 @@ A Machine Learning web application that predicts house prices based on property 
 - Pandas
 - NumPy
 - Scikit-learn
+- Linear Regression
 - Streamlit
 - Joblib
 
@@ -32,46 +37,51 @@ HousePricePrediction/
 ├── feature_columns.pkl
 ├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+└── screenshot.png
 ```
+
+## 📸 Application Screenshot
+
+![House Price Prediction Application](screenshot.png)
 
 ## ⚙️ Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/armacreation/House-Price-Prediction.git
 ```
 
-2. Open the project folder:
+### 2. Navigate to Project Folder
 
 ```bash
-cd HousePricePrediction
+cd House-Price-Prediction
 ```
 
-3. Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Train the model:
-
-```bash
-python model.py
-```
-
-5. Run the Streamlit application:
+### 4. Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-## 📊 Machine Learning Model
+## 🤖 Machine Learning Model
 
-- Algorithm: Linear Regression
-- Dataset: Housing.csv
-- Evaluation metrics: R² Score, MAE, and RMSE.
+- **Algorithm:** Linear Regression
+- **Dataset:** Housing Dataset
+- **Data Processing:** Pandas and NumPy
+- **Model Training:** Scikit-learn
+- **Model Storage:** Joblib
+
+## 🎯 Project Objective
+
+The objective of this project is to apply Machine Learning concepts to a real-world regression problem and build an interactive application that estimates house prices.
 
 ## 👩‍💻 Developer
 
@@ -79,10 +89,8 @@ streamlit run app.py
 
 BS Artificial Intelligence Student
 
-GitHub: https://github.com/armacreation
+GitHub: [@armacreation](https://github.com/armacreation)
 
 ---
 
-## 📸 Application Screenshot
-
-![House Price Prediction App](screenshot.png)
+⭐ If you find this project useful, consider giving it a star!
